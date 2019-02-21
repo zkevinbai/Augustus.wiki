@@ -1,6 +1,6 @@
 # Augustus Database Schema
 
-## Users Table
+## users
 | Column Name     | Data Type      | Details                   |
 | :---            |     :---:      |          :---             |
 | id              | integer        | not null, primary key     |
@@ -10,3 +10,13 @@
 | created_at      | datetime       | not null                  | 
 | updated_at      | datetime       | not null                  | 
 * index on `session_token, unique: true`
+
+## tags
+| Column Name     | Data Type      | Details                   |
+| :---            |     :---:      |          :---             |
+| id              | integer        | not null, primary key     |
+| tag_text        | string         | not null, indexed, unique |
+| tag_id          | string         | indexed, foreign key      | 
+| created_at      | datetime       | not null                  | 
+| updated_at      | datetime       | not null                  | 
+* `tag_id` references `tags`
