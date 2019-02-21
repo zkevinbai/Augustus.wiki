@@ -1,4 +1,4 @@
-# Augustus Schema
+# Augustus Database Schema
 
 ## Users Table
 | Column Name     | Data Type      | Details                   |
