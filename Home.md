@@ -1,4 +1,6 @@
 Welcome to the Augustus wiki!
 
 Navigation
-* [Schema](Schema)
+* [Database Schema](Database-Schema)
+* [Sample State](Sample-State)
+
