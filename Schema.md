@@ -25,7 +25,7 @@
 | Column Name     | Data Type      | Details                   |
 | :---            |     :---:      |          :---             |
 | id              | integer        | not null, primary key     |
-| note_body       | string         |                           |
+| body            | string         |                           |
 | created_at      | datetime       | not null                  | 
 | updated_at      | datetime       | not null                  | 
 
