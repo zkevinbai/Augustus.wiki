@@ -1,4 +1,4 @@
 Welcome to the Augustus wiki!
 
 Navigation
-* [Schema](Database Schema)
+* [Schema](Database/Schema)
