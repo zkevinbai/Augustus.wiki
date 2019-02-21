@@ -1,4 +1,4 @@
 Welcome to the Augustus wiki!
 
-Schema
-[Schema](schema)
+Navigation
+* [Schema](schema)
