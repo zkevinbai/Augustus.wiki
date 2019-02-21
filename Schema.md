@@ -20,3 +20,23 @@
 | created_at      | datetime       | not null                  | 
 | updated_at      | datetime       | not null                  | 
 * `tag_id` references `tags`
+
+## notes
+| Column Name     | Data Type      | Details                   |
+| :---            |     :---:      |          :---             |
+| id              | integer        | not null, primary key     |
+| note_body       | string         |                           |
+| created_at      | datetime       | not null                  | 
+| updated_at      | datetime       | not null                  | 
+
+## note_tags_join
+| Column Name     | Data Type      | Details                   |
+| :---            |     :---:      |          :---             |
+| id              | integer        | not null, primary key     |
+| tag_id          | integer        | not null, indexed, unique |
+| note_id         | integer        | not null, indexed, unique |
+| created_at      | datetime       | not null                  | 
+| updated_at      | datetime       | not null                  | 
+* `tag_id` references `tags`
+* `note_id` references `notes`
+
