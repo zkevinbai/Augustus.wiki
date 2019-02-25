@@ -4,7 +4,19 @@
     users: {
       1: {
         id: 1,
+        username: Otto,
+        profile_picture: "
         email: "octavian@julia.com"
+      },
+    },
+   notebooks: {
+      1: {
+        id: 1,
+        notebook_title: "University Notes",
+      },
+      2: {
+        id: 2,
+        tag_text: "Programming",
       },
     },
     tags: {
@@ -14,7 +26,7 @@
       },
       2: {
         id: 2,
-        tag_text: "programming",
+        tag_text: "algorithims",
       },
       3: {
         id: 3,
@@ -30,7 +42,7 @@
                     and other tech­nologies to the production and distribution of economic goods.",
       },
     }
-    note_tags_join: {
+    taggings: {
       1: {
         id: 1,
         tag_id: 3,
@@ -48,6 +60,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    notebook: ["Notebook name already in use"]
   },
   session: { currentUserId: 25 }
 }
