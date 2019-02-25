@@ -28,29 +28,36 @@ Frontend Components are organized as follows:
 ## Session Forms
 `/signup`
   + `SessionForm`
+
 `/login`
   + `SessionForm`
 
 ## Notebooks
 `/notebooks`
   + `NotebooksIndex`
+
 `/notebooks/:id`
   + `NotebookShow`
+
 `/notebooks/:edit`
   + `NotebookEdit`
 
 ## Notes
 `/notes`
   + `NotesIndex`
+
 `/notes/:id`
   + `NoteShow`
+
 `/notes/:edit`
   + `NoteEdit`
 
 ## Tags
 `/tags`
   + `TagsIndex`
+
 `/tags/:id`
   + `TagShow`
+
 `/tags/:edit`
   + `TagEdit`
