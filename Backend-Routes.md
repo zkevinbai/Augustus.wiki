@@ -1,1 +1,2 @@
-come back later
+# HTML
+* `GET /` `StaticPagesController#root` 
