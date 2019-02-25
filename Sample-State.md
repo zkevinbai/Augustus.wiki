@@ -5,7 +5,7 @@
       1: {
         id: 1,
         username: Otto,
-        profile_picture: "
+        profile_picture: ""
         email: "octavian@julia.com"
       },
     },
