@@ -11,25 +11,34 @@
 | updated_at      | datetime       | not null                  | 
 * index on `session_token, unique: true`
 
-## tags
+## notebooks
 | Column Name     | Data Type      | Details                   |
 | :---            |     :---:      |          :---             |
 | id              | integer        | not null, primary key     |
-| tag_text        | string         | not null, indexed, unique |
-| tag_id          | string         | indexed, foreign key      | 
+| notebook_title  | string         | not null, indexed, unique |
 | created_at      | datetime       | not null                  | 
 | updated_at      | datetime       | not null                  | 
-* `tag_id` references `tags`
+* index on `notebook_title, unique: true`
 
 ## notes
 | Column Name     | Data Type      | Details                   |
 | :---            |     :---:      |          :---             |
 | id              | integer        | not null, primary key     |
+| note_title      | string         |                           |
 | note_body       | string         |                           |
 | created_at      | datetime       | not null                  | 
 | updated_at      | datetime       | not null                  | 
 
-## note_tags_join
+## tags
+| Column Name     | Data Type      | Details                   |
+| :---            |     :---:      |          :---             |
+| id              | integer        | not null, primary key     |
+| tag_title       | string         | not null, indexed, unique |
+| created_at      | datetime       | not null                  | 
+| updated_at      | datetime       | not null                  | 
+* index on `tag_title, unique: true`
+
+## taggings
 | Column Name     | Data Type      | Details                   |
 | :---            |     :---:      |          :---             |
 | id              | integer        | not null, primary key     |
