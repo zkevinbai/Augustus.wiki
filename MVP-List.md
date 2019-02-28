@@ -10,7 +10,7 @@
     * Protected routes
     * Authentication required routes
     * Production quality styling
-    * Demo login
+    * Demo login with automatic field entries
 
 2. **Splash Page**: New account creation, login, and guest/demo login
     * Estimate: 1 day
