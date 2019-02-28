@@ -52,10 +52,7 @@
       },
     }
   },
-  ui: {
-    loading: true/false
-  },
-  errors: {
+ errors: {
     login: ["Incorrect username/password combination"],
     notebook: ["Notebook name already in use"]
   },
