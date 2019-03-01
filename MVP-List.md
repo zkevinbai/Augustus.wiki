@@ -1,5 +1,7 @@
 [Gantt Chart](https://drive.google.com/file/d/1CKzCHPTR9cIW-1n58oL2Kok4fSOfkQUN/view?usp=sharing)
 
+The app will allow users to make accounts, make notes using a rich text editor, and use notebooks and tags to organize their notes.
+
 # _Augustus Features_ #
 1. **User Authentication**: New account creation, login, and guest/demo login
     * Estimate: 2 days
