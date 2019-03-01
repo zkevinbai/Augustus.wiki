@@ -19,7 +19,7 @@
 | created_at      | datetime       | not null                  | 
 | updated_at      | datetime       | not null                  | 
 * index on `notebook_title, unique: true`
-* index on `user_id
+* index on `user_id`
 
 # notes
 | Column Name     | Data Type      | Details                   |
