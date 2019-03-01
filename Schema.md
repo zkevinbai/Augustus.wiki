@@ -27,8 +27,10 @@
 | id              | integer        | not null, primary key     |
 | note_title      | string         |                           |
 | note_body       | string         |                           |
+| notebook_id     | integer        | not null, indexed         |
 | created_at      | datetime       | not null                  | 
 | updated_at      | datetime       | not null                  | 
+* index on `notebook_id`
 
 # tags
 | Column Name     | Data Type      | Details                   |
