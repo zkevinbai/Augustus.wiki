@@ -15,9 +15,11 @@
 | :---            |     :---:      |          :---             |
 | id              | integer        | not null, primary key     |
 | notebook_title  | string         | not null, indexed, unique |
+| user_id         | integer        | not null, indexed         |
 | created_at      | datetime       | not null                  | 
 | updated_at      | datetime       | not null                  | 
 * index on `notebook_title, unique: true`
+* index on `user_id
 
 # notes
 | Column Name     | Data Type      | Details                   |
@@ -33,9 +35,11 @@
 | :---            |     :---:      |          :---             |
 | id              | integer        | not null, primary key     |
 | tag_title       | string         | not null, indexed, unique |
+| user_id         | integer        | not null, indexed         |
 | created_at      | datetime       | not null                  | 
 | updated_at      | datetime       | not null                  | 
 * index on `tag_title, unique: true`
+* index on `user_id
 
 # taggings
 | Column Name     | Data Type      | Details                   |
