@@ -9,6 +9,7 @@
         email: "octavian@julia.com"
       },
     },
+
    notebooks: {
       1: {
         id: 1,
@@ -19,6 +20,14 @@
         tag_text: "Programming",
       },
     },
+
+    notes: {
+      11: {
+        id: 11,
+        note_body: "The substantial consumption of economic goods is possible only when ..."
+      },
+    },
+
     tags: {
       1: {
         id: 1,
@@ -33,12 +42,7 @@
         tag_text: "books",
       },
     },
-    notes: {
-      11: {
-        id: 11,
-        note_body: "The substantial consumption of economic goods is possible only when ..."
-      },
-    }
+
     taggings: {
       1: {
         id: 1,
