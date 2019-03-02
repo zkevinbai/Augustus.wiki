@@ -19,7 +19,7 @@
 | created_at      | datetime       | not null                  | 
 | updated_at      | datetime       | not null                  | 
 * index on `[notebook_title, user_id]`, unique: true
-* index on `notebook_title
+* index on `notebook_title`
 * index on `user_id`
 
 # notes
