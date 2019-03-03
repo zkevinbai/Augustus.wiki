@@ -4,8 +4,7 @@
     users: {
       1: {
         id: 1,
-        username: Otto,
-        profile_picture: ""
+        username: Octavian,
         email: "octavian@julia.com"
       },
     },
