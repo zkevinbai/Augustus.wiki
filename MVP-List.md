@@ -57,7 +57,12 @@ The app will allow users to make accounts, make notes using a rich text editor, 
     * Tag patch supports editing Tag
     * Tag delete supports removing Tag
 
-8. *Search* 
+Bonus. 
+*Premium Modals* 
+    * Estimate: 1 day
+    * Appears when user clicks on resources which they do not have access to
+
+*Search* 
     * Estimate: 2 days
     * Search by notebook returns all notebooks which match search params
     * Search by note returns all note which match search params
